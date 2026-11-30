@@ -1,0 +1,1925 @@
+{
+ "carrera": "INGENIERIA INDUSTRIAL",
+ "institucion": "Universidad Católica del Cibao",
+ "version": "IIN-R2-2019",
+ "resolucion": "38-2018",
+ "creditos_totales_documento": 256,
+ "asignaturas": [
+  {
+   "codigo": "AGR 001",
+   "nombre": "ECOLOGIA Y MEDIO AMBIENTE",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 1,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Ambiental",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIM 001",
+   "nombre": "MATEMATICAS I",
+   "T": 5,
+   "P": 0,
+   "creditos": 5,
+   "cuatrimestre": 1,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Matemática",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 002",
+   "nombre": "ESPAÑOL I",
+   "T": 4,
+   "P": 0,
+   "creditos": 4,
+   "cuatrimestre": 1,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 018",
+   "nombre": "ACTIVIDAD COCURRICULAR",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 1,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 057",
+   "nombre": "INGLES I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 1,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 058",
+   "nombre": "LAB. DE INGLES I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 1,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Humanidades",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "HUM 103",
+   "nombre": "ORIENTACION UNIVERSITARIA",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 1,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 106",
+   "nombre": "TEOLOGIA I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 1,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 111",
+   "nombre": "INTRODUCCION A LA FILOSOFIA",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 1,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 110",
+   "nombre": "TEOLOGIA II",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 2,
+   "prerrequisitos": [
+    "HUM 106"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 006",
+   "nombre": "ESPAÑOL II",
+   "T": 4,
+   "P": 0,
+   "creditos": 4,
+   "cuatrimestre": 2,
+   "prerrequisitos": [
+    "HUM 002"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "ICI 065",
+   "nombre": "GEOMETRIA DESCRIPTIVA",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 2,
+   "prerrequisitos": [
+    "CIM 001"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Dibujo / geometría",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "ICI 066",
+   "nombre": "LAB. DE GEOMETRIA DESCRIPTIVA",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 2,
+   "prerrequisitos": [
+    "CIM 001"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Dibujo / geometría",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "HUM 059",
+   "nombre": "INGLES II",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 2,
+   "prerrequisitos": [
+    "HUM 057",
+    "HUM 058"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 060",
+   "nombre": "LAB. DE INGLES II",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 2,
+   "prerrequisitos": [
+    "HUM 057",
+    "HUM 058"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Humanidades",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "CIM 002",
+   "nombre": "MATEMATICAS II",
+   "T": 5,
+   "P": 0,
+   "creditos": 5,
+   "cuatrimestre": 2,
+   "prerrequisitos": [
+    "CIM 001"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Matemática",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIF 009",
+   "nombre": "FISICA INTRODUCTORIA",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 2,
+   "prerrequisitos": [
+    "CIM 001"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Física",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIF 010",
+   "nombre": "LAB. DE FISICA INTRODUCTORIA",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 2,
+   "prerrequisitos": [
+    "CIM 001"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Física",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "CIF 011",
+   "nombre": "FISICA I",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "CIF 009",
+    "CIF 010"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Física",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIF 012",
+   "nombre": "LAB. DE FISICA I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "CIF 009",
+    "CIF 010"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Física",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "CIM 004",
+   "nombre": "CALCULO I",
+   "T": 5,
+   "P": 0,
+   "creditos": 5,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "CIM 002"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Matemática",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "ADM 002",
+   "nombre": "ADMINISTRACION I",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "HUM 006"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Administración",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIQ 016",
+   "nombre": "QUIMICA I",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "CIM 002"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Química",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIQ 017",
+   "nombre": "LAB. DE QUIMICA I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "CIM 002"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Química",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 005",
+   "nombre": "SEMINARIO I",
+   "T": 0,
+   "P": 0,
+   "creditos": 0,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "HUM 103"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 100",
+   "nombre": "DIBUJO TECNICO I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "ICI 065",
+    "ICI 066"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 101",
+   "nombre": "LAB. DE DIBUJO TECNICO I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "ICI 065",
+    "ICI 066"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 197",
+   "nombre": "FILOSOFIA DE LA INGENIERIA INDUSTRIAL",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "CIF 009",
+    "CIF 010",
+    "CIM 002",
+    "HUM 111"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "LIN 013",
+   "nombre": "INGLES TECNICO I (IIN)",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "HUM 059",
+    "HUM 060"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Idiomas técnicos",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "LIN 014",
+   "nombre": "LAB. DE INGLES TECNICO I (IIN)",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 3,
+   "prerrequisitos": [
+    "HUM 059",
+    "HUM 060"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Idiomas técnicos",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "LIN 015",
+   "nombre": "INGLES TECNICO II (IIN)",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "LIN 013",
+    "LIN 014"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Idiomas técnicos",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "LIN 016",
+   "nombre": "LAB. DE INGLES TECNICO II (IIN)",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "LIN 013",
+    "LIN 014"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Idiomas técnicos",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 102",
+   "nombre": "TECNOLOGIA MECANICA I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "IIN 100",
+    "IIN 101"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 103",
+   "nombre": "LAB. DE TECNOLOGIA MECANICA I",
+   "T": 0,
+   "P": 4,
+   "creditos": 2,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "IIN 100",
+    "IIN 101"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 104",
+   "nombre": "DIBUJO TECNICO II",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "IIN 100",
+    "IIN 101"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 105",
+   "nombre": "LAB. DE DIBUJO TECNICO II",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "IIN 100",
+    "IIN 101"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "CIM 013",
+   "nombre": "ESTADISTICAS I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "CIM 002"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Matemática",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIM 014",
+   "nombre": "LAB. DE ESTADISTICAS I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "CIM 002"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Matemática",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "CIM 010",
+   "nombre": "CALCULO II",
+   "T": 5,
+   "P": 0,
+   "creditos": 5,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "CIM 004"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Matemática",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIF 013",
+   "nombre": "FISICA II",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "CIF 011",
+    "CIF 012"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Física",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIF 014",
+   "nombre": "LAB. DE FISICA II",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 4,
+   "prerrequisitos": [
+    "CIF 011",
+    "CIF 012"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Física",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "CIM 011",
+   "nombre": "CALCULO III",
+   "T": 4,
+   "P": 0,
+   "creditos": 4,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "CIM 010"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Matemática",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 022",
+   "nombre": "SEMINARIO II",
+   "T": 0,
+   "P": 0,
+   "creditos": 0,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "IIN 005"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 008",
+   "nombre": "METODOLOGIA DE LA INVESTIGACION",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "CIM 013",
+    "CIM 014"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 106",
+   "nombre": "MECANICA DE FLUIDOS",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "CIF 013",
+    "CIF 014"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 107",
+   "nombre": "LAB. DE MECANICA DE FLUIDOS",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "CIF 013",
+    "CIF 014"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 108",
+   "nombre": "TECNOLOGIA MECANICA II",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "IIN 102",
+    "IIN 103",
+    "IIN 104",
+    "IIN 105"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 109",
+   "nombre": "LAB. DE TECNOLOGIA MECANICA II",
+   "T": 0,
+   "P": 4,
+   "creditos": 2,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "IIN 102",
+    "IIN 103",
+    "IIN 104",
+    "IIN 105"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 110",
+   "nombre": "INGENIERIA DE METODOS I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "IIN 102",
+    "IIN 103",
+    "IIN 197"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 111",
+   "nombre": "LAB. DE INGENIERIA DE METODOS I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "IIN 102",
+    "IIN 103",
+    "IIN 197"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 118",
+   "nombre": "INTRODUCCION A LOS CIRCUITOS ELECTRICOS",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "CIF 013",
+    "CIF 014"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 119",
+   "nombre": "LAB. DE INTRODUCCION A LOS CIRCUITOS ELECTRICOS",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 5,
+   "prerrequisitos": [
+    "CIF 013",
+    "CIF 014"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 122",
+   "nombre": "INGENIERIA DE METODOS II",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "IIN 110",
+    "IIN 111"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 123",
+   "nombre": "LAB. DE INGENIERIA DE METODOS II",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "IIN 110",
+    "IIN 111"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 124",
+   "nombre": "HIGIENE INDUSTRIAL",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "IIN 110",
+    "IIN 111"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 125",
+   "nombre": "LAB. DE HIGIENE INDUSTRIAL",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "IIN 110",
+    "IIN 111"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 112",
+   "nombre": "MANTENIMIENTO INDUSTRIAL",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "IIN 108",
+    "IIN 109"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 113",
+   "nombre": "LAB. DE MANTENIMIENTO INDUSTRIAL",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "IIN 108",
+    "IIN 109"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 114",
+   "nombre": "MECANICA RACIONAL I",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "CIM 011",
+    "IIN 106",
+    "IIN 107"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 115",
+   "nombre": "LAB. DE MECANICA RACIONAL I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "CIM 011",
+    "IIN 106",
+    "IIN 107"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 116",
+   "nombre": "CIENCIA DE LOS MATERIALES",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "IIN 108",
+    "IIN 109"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 117",
+   "nombre": "LAB. DE CIENCIA DE LOS MATERIALES",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "IIN 108",
+    "IIN 109"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 198",
+   "nombre": "DIRECCION DE OPERACIONES I",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "ADM 002",
+    "IIN 110",
+    "IIN 111"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 132",
+   "nombre": "INTRODUCCION A LA ELECTRONICA",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "CIM 011",
+    "IIN 118",
+    "IIN 119"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 133",
+   "nombre": "LAB. DE INTRODUCCION A LA ELECTRONICA",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 6,
+   "prerrequisitos": [
+    "CIM 011",
+    "IIN 118",
+    "IIN 119"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 134",
+   "nombre": "CONTABILIDAD PARA INGENIERO",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 7,
+   "prerrequisitos": [
+    "IIN 198"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 135",
+   "nombre": "LAB. DE CONTABILIDAD PARA INGENIERO",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 7,
+   "prerrequisitos": [
+    "IIN 198"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 138",
+   "nombre": "INTRODUCCION A LA TERMODINAMICA",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 7,
+   "prerrequisitos": [
+    "CIF 011",
+    "CIF 012",
+    "CIQ 016",
+    "CIQ 017"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 140",
+   "nombre": "SEGURIDAD INDUSTRIAL",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 7,
+   "prerrequisitos": [
+    "IIN 124",
+    "IIN 125"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 141",
+   "nombre": "LAB. DE SEGURIDAD INDUSTRIAL",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 7,
+   "prerrequisitos": [
+    "IIN 124",
+    "IIN 125"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 199",
+   "nombre": "DIRECCION DE OPERACIONES II",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 7,
+   "prerrequisitos": [
+    "IIN 198"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 126",
+   "nombre": "RESISTENCIA DE MATERIALES I",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 7,
+   "prerrequisitos": [
+    "CIM 011",
+    "IIN 114",
+    "IIN 115"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 127",
+   "nombre": "LAB. DE RESISTENCIA DE MATERIALES I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 7,
+   "prerrequisitos": [
+    "CIM 011",
+    "IIN 114",
+    "IIN 115"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 081",
+   "nombre": "PROYECTO INTEGRADOR DE CONOCIMIENTO I",
+   "T": 5,
+   "P": 0,
+   "creditos": 5,
+   "cuatrimestre": 7,
+   "prerrequisitos": [
+    "IIN 112",
+    "IIN 113",
+    "IIN 124",
+    "IIN 125",
+    "IIN 198"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 041",
+   "nombre": "SEMINARIO III",
+   "T": 0,
+   "P": 0,
+   "creditos": 0,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "IIN 022"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 128",
+   "nombre": "INTRODUCCION A LA INGENIERIA DE ALIMENTOS",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "CIQ 016",
+    "CIQ 017",
+    "IIN 112",
+    "IIN 113"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 129",
+   "nombre": "LAB. DE INTRODUCCION A LA INGENIERIA DE ALIMENTOS",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "CIQ 016",
+    "CIQ 017",
+    "IIN 112",
+    "IIN 113"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "ELE 010",
+   "nombre": "ELECTIVA I",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "IIN 081",
+    "IIN 134",
+    "IIN 135",
+    "IIN 199"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Electivas",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIM 015",
+   "nombre": "ESTADISTICAS II",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "CIM 013",
+    "CIM 014"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Matemática",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CIM 016",
+   "nombre": "LAB. DE ESTADISTICAS II",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "CIM 013",
+    "CIM 014"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Matemática",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 142",
+   "nombre": "LOGISTICA I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "IIN 199"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 143",
+   "nombre": "LAB. DE LOGISTICA I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "IIN 199"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 152",
+   "nombre": "INVESTIGACION DE OPERACIONES I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "IIN 081"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 153",
+   "nombre": "LAB. DE INVESTIGACION DE OPERACIONES I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "IIN 081"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 154",
+   "nombre": "MAQUINAS ELECTRICAS I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "CIM 011",
+    "IIN 138"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 155",
+   "nombre": "LAB. DE MAQUINAS ELECTRICAS",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "CIM 011",
+    "IIN 138"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 148",
+   "nombre": "FUNDAMENTO DE SUPERVISION",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 8,
+   "prerrequisitos": [
+    "IIN 081",
+    "IIN 140",
+    "IIN 141"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 150",
+   "nombre": "LOGISTICA II",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "IIN 081",
+    "IIN 142",
+    "IIN 143"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 151",
+   "nombre": "LAB. DE LOGISTICA II",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "IIN 081",
+    "IIN 142",
+    "IIN 143"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "ADM 001",
+   "nombre": "ECONOMIA I",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "CIM 015",
+    "CIM 016"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Administración",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 156",
+   "nombre": "FILOSOFIA DE LA CALIDAD",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "CIM 015",
+    "CIM 016",
+    "IIN 148"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 158",
+   "nombre": "INTRODUCCION A LA NEUMATICA",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "IIN 138"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 159",
+   "nombre": "LAB. DE INTRODUCCION A LA NEUMATICA",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "IIN 138"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 160",
+   "nombre": "INVESTIGACION DE OPERACIONES II",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "IIN 152",
+    "IIN 153"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 161",
+   "nombre": "LAB. DE INVESTIGACION DE OPERACIONES II",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "IIN 152",
+    "IIN 153"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 162",
+   "nombre": "INGENIERIA ECONOMICA",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "IIN 134",
+    "IIN 135",
+    "IIN 152",
+    "IIN 153"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 172",
+   "nombre": "AUTOMATISMO ELECTRICO",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "IIN 132",
+    "IIN 133",
+    "IIN 154",
+    "IIN 155"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 173",
+   "nombre": "LAB. DE AUTOMATISMO ELECTRICO",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "IIN 132",
+    "IIN 133",
+    "IIN 154",
+    "IIN 155"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "HUM 428",
+   "nombre": "TEOLOGIA III",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 9,
+   "prerrequisitos": [
+    "HUM 110"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 048",
+   "nombre": "SEMINARIO IV",
+   "T": 0,
+   "P": 0,
+   "creditos": 0,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "IIN 041"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 068",
+   "nombre": "EMPRENDEDOR DE EMPRESAS I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "IIN 160",
+    "IIN 161"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "CON 416",
+   "nombre": "ANALISIS DE ESTADOS FINANCIEROS",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "IIN 162"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Contabilidad",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 003",
+   "nombre": "INTRODUCCION A LA SOCIOLOGIA",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 10,
+   "prerrequisitos": [],
+   "requiere_bachillerato": true,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "HUM 012",
+   "nombre": "ETICA PROFESIONAL",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "ELE 010"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Humanidades",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 039",
+   "nombre": "ANTEPROYECTO DE TESIS",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "HUM 008",
+    "IIN 160",
+    "IIN 161"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 164",
+   "nombre": "INSTALACIONES ELECTRICAS I",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "IIN 154",
+    "IIN 155"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 165",
+   "nombre": "LAB. DE INSTALACIONES ELECTRICAS I",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "IIN 154",
+    "IIN 155"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 168",
+   "nombre": "CONTROL ESTADISTICO DE LA CALIDAD",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "CIM 015",
+    "CIM 016",
+    "IIN 156"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 169",
+   "nombre": "LAB. DE CONTROL ESTADISTICO DE LA CALIDAD",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "CIM 015",
+    "CIM 016",
+    "IIN 156"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 201",
+   "nombre": "DISEÑO Y DESARROLLO DE PRODUCTOS",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 10,
+   "prerrequisitos": [
+    "IIN 160",
+    "IIN 161"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "MDT 001",
+   "nombre": "MERCADOTECNIA I",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "ADM 002"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Mercadotecnia",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 170",
+   "nombre": "NORMALIZACION INDUSTRIAL",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "IIN 168",
+    "IIN 169"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 171",
+   "nombre": "LAB. DE NORMALIZACION INDUSTRIAL",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "IIN 168",
+    "IIN 169"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 174",
+   "nombre": "DISEÑO DE EXPERIMENTOS",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "IIN 168",
+    "IIN 169"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 175",
+   "nombre": "LAB. DE DISEÑO DE EXPERIMENTOS",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "IIN 168",
+    "IIN 169"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "IIN 200",
+   "nombre": "DISEÑO Y EVALUACION DE PROYECTOS",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "CON 416"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 146",
+   "nombre": "CLIMATIZACION INDUSTRIAL",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "IIN 172",
+    "IIN 173"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 147",
+   "nombre": "LAB. DE CLIMATIZACION INDUSTRIAL",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "IIN 172",
+    "IIN 173"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "ELE 015",
+   "nombre": "ELECTIVA II",
+   "T": 2,
+   "P": 0,
+   "creditos": 2,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "CON 416",
+    "ELE 010",
+    "IIN 068",
+    "IIN 164",
+    "IIN 165",
+    "IIN 168",
+    "IIN 169",
+    "IIN 201"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Electivas",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "ELE 016",
+   "nombre": "LAB. DE ELECTIVA II",
+   "T": 0,
+   "P": 2,
+   "creditos": 1,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "CON 416",
+    "ELE 010",
+    "IIN 068",
+    "IIN 164",
+    "IIN 165",
+    "IIN 168",
+    "IIN 169",
+    "IIN 201"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Electivas",
+   "es_laboratorio": true
+  },
+  {
+   "codigo": "ADM 026",
+   "nombre": "PSICOLOGIA INDUSTRIAL",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "IIN 199"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Administración",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 044",
+   "nombre": "ANALISIS DE COSTO",
+   "T": 3,
+   "P": 0,
+   "creditos": 3,
+   "cuatrimestre": 11,
+   "prerrequisitos": [
+    "CON 416"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 087",
+   "nombre": "PROYECTO INTEGRADOR DE CONOCIMIENTOII (TESIS)",
+   "T": 6,
+   "P": 0,
+   "creditos": 6,
+   "cuatrimestre": 12,
+   "prerrequisitos": [
+    "ELE 015",
+    "ELE 016",
+    "IIN 044",
+    "IIN 150",
+    "IIN 151",
+    "IIN 174",
+    "IIN 175"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  },
+  {
+   "codigo": "IIN 203",
+   "nombre": "PASANTIA DE GRADO",
+   "T": 8,
+   "P": 0,
+   "creditos": 8,
+   "cuatrimestre": 12,
+   "prerrequisitos": [
+    "IIN 150",
+    "IIN 151",
+    "IIN 160",
+    "IIN 161",
+    "IIN 174",
+    "IIN 175"
+   ],
+   "requiere_bachillerato": false,
+   "area": "Ingeniería Industrial",
+   "es_laboratorio": false
+  }
+ ],
+ "electivas": {
+  "ELE 010 (Electiva I)": [
+   {
+    "codigo": "IIN 176",
+    "nombre": "GESTION DEL RIESGO FINANCIERO",
+    "creditos": null
+   },
+   {
+    "codigo": "IIN 178",
+    "nombre": "AUDITORIA INTERNA DE CALIDAD",
+    "creditos": null
+   },
+   {
+    "codigo": "IIN 186",
+    "nombre": "DESARROLLO SUSTENTABLE",
+    "creditos": null
+   },
+   {
+    "codigo": "IIN 188",
+    "nombre": "LEAN MANUFACTURING",
+    "creditos": null
+   },
+   {
+    "codigo": "IIN 190",
+    "nombre": "GESTION EMPRESARIAL",
+    "creditos": null
+   }
+  ],
+  "ELE 015 (Electiva II)": [
+   {
+    "codigo": "IIN 136",
+    "nombre": "INGENIERIA DE ALIMENTOS II",
+    "creditos": null
+   },
+   {
+    "codigo": "IIN 180",
+    "nombre": "SIMULACION",
+    "creditos": null
+   }
+  ],
+  "ELE 016 (Lab. de Electiva II)": [
+   {
+    "codigo": "IIN 181",
+    "nombre": "LAB. DE SIMULACION",
+    "creditos": null
+   },
+   {
+    "codigo": "IIN 137",
+    "nombre": "LAB. DE INGENIERIA DE ALIMENTOS II",
+    "creditos": null
+   }
+  ]
+ },
+ "pendientes_de_confirmar": [
+  "El PDF no indica créditos ni prerrequisitos de las opciones de electivas (IIN 176…190, 136, 137, 180, 181): hay que ingresarlos o confirmarlos.",
+  "No hay distinción entre prerrequisito y correquisito: se asumió que todos exigen asignatura aprobada.",
+  "BAC H se interpretó como \"haber completado el bachillerato\" (sin prerrequisito de asignatura).",
+  "Emparejamiento de electivas con sus laboratorios (136↔137, 180↔181) inferido por nombre.",
+  "El nombre de IIN 087 viene con el error \"CONOCIMIENTOII\" en el documento original.",
+  "Reglas institucionales no incluidas en el PDF: máximo de créditos por cuatrimestre, nota mínima, política de retiros, índice para graduación."
+ ]
+}
