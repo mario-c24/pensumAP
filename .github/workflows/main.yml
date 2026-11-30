@@ -8,25 +8,27 @@ on:
 jobs:
   build-windows:
     runs-on: windows-latest
-    defaults:
-      run:
-        working-directory: ./centro-academico/centro-academico
     steps:
-      - uses: actions/checkout@v4
+      - name: Descargar el código
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
+      - name: Instalar Node 20
+        uses: actions/setup-node@v4
         with:
           node-version: 20
 
       - name: Instalar dependencias
         run: npm install
 
-      - name: Construir el ejecutable
+      - name: Correr pruebas
+        run: npm test
+
+      - name: Construir el instalador
         run: npm run dist -- --publish never
 
       - name: Subir el instalador
         uses: actions/upload-artifact@v4
         with:
           name: instalador-windows
-          path: ./centro-academico/centro-academico/dist/*.exe
+          path: dist/*.exe
           if-no-files-found: error
