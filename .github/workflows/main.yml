@@ -9,26 +9,35 @@ jobs:
   build-windows:
     runs-on: windows-latest
     steps:
-      - name: Descargar el código
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Instalar Node 20
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 20
 
+      - name: Localizar el proyecto
+        shell: pwsh
+        run: |
+          Get-ChildItem -Recurse -Depth 2 | Where-Object { $_.FullName -notmatch 'node_modules|\.git' } | Select-Object -ExpandProperty FullName
+          $pkg = Get-ChildItem -Recurse -Filter package.json | Where-Object { $_.FullName -notmatch 'node_modules' } | Select-Object -First 1
+          if (-not $pkg) { Write-Error 'No se encontró package.json en el repositorio'; exit 1 }
+          "PROYECTO=$($pkg.DirectoryName)" | Out-File -FilePath $env:GITHUB_ENV -Append
+
       - name: Instalar dependencias
+        working-directory: ${{ env.PROYECTO }}
         run: npm install
 
       - name: Correr pruebas
+        working-directory: ${{ env.PROYECTO }}
         run: npm test
 
       - name: Construir el instalador
+        working-directory: ${{ env.PROYECTO }}
         run: npm run dist -- --publish never
 
       - name: Subir el instalador
         uses: actions/upload-artifact@v4
         with:
           name: instalador-windows
-          path: dist/*.exe
+          path: ${{ env.PROYECTO }}/dist/*.exe
           if-no-files-found: error
