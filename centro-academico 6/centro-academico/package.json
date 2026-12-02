@@ -1,0 +1,43 @@
+{
+ "name": "centro-academico",
+ "version": "1.0.0",
+ "description": "Centro de control académico: pensum, prerrequisitos y planificación",
+ "main": "main.js",
+ "author": "Mr. Holyblack",
+ "license": "MIT",
+ "scripts": {
+  "start": "electron .",
+  "test": "node test.js && node test/pensum.test.js && node test/importador.test.js && node test/almacen.test.js && node test/interfaz.test.js && node test/web.test.js",
+  "dist": "electron-builder --win nsis",
+  "web": "node tools/construir-web.js vista-previa.html"
+ },
+ "devDependencies": {
+  "electron": "^33.2.0",
+  "electron-builder": "^25.1.8"
+ },
+ "build": {
+  "appId": "com.holyblack.centroacademico",
+  "productName": "Centro Academico",
+  "files": [
+   "main.js",
+   "preload.js",
+   "index.html",
+   "style.css",
+   "app.js",
+   "engine.js",
+   "src/**/*",
+   "datos_recuperables/**/*"
+  ],
+  "win": {
+   "target": "nsis"
+  },
+  "nsis": {
+   "oneClick": false,
+   "allowToChangeInstallationDirectory": true,
+   "createDesktopShortcut": true
+  }
+ },
+ "dependencies": {
+  "pdfjs-dist": "3.11.174"
+ }
+}

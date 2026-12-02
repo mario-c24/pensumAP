@@ -1,0 +1,380 @@
+    Validadas                               Universidad Católica del Cibao
+    No Cursadas                                                                                                              11/29/2026
+   Reprobadas
+                                                      UCATECI                                                                4:13:37 PM
+   Convalidadas
+   Revalidadas
+                                  VALIDACIÓN DE ASIGNATURAS CURSADAS SEGÚN
+                                                    PÉNSUM
+
+20990101          ESTUDIANTE DE PRUEBA                                          Versión:       IIN-R-2-2019
+
+
+                                                                            Crédit
+Período Código      Asignaturas
+                                                                             os
+                                                                                   Puntos      Período/Calificación
+
+         AGR001     ECOLOGIA Y MEDIO AMBIENTE                                 2        8            R1 2024 A
+
+         CIM001     MATEMATICAS I                                             5       20            R1 2024 A
+
+         HUM002     ESPAÑOL I                                                 4       16            R1 2024 A
+
+         HUM018     ACTIVIDAD COCURRICULAR                                    1        4            R1 2024 A
+
+         HUM057     INGLES I                                                  0        0
+
+SEM1     HUM058     LAB. DE INGLES I                                          0        0
+
+         HUM103     ORIENTACION UNIVERSITARIA                                 2        6            R1 2024 B
+
+         HUM106     TEOLOGIA I                                                2        8            R1 2024 A
+
+         HUM111     INTRODUCCION A LA FILOSOFIA                               3       12            R1 2025 A
+
+                                                                              19      74
+
+
+         IIN136     INGENIERIA DE ALIMENTOS II                                0        0
+
+         IIN180     SIMULACION                                                0        0
+ELE015
+                                                                              0        0
+
+
+         IIN137     LAB. DE INGENIERIA DE ALIMENTOS II                        0        0
+
+         IIN181     LAB. DE SIMULACION                                        0        0
+ELE016
+                                                                              0        0
+
+
+         IIN176     GESTION DEL RIESGO FINANCIERO                             0        0
+
+         IIN178     AUDITORIA INTERNA DE CALIDAD                              0        0
+
+         IIN186     DESARROLLO SUSTENTABLE                                    0        0
+
+ELE010   IIN188     LEAN MANUFACTURING                                        0        0
+
+         IIN190     GESTION EMPRESARIAL                                       0        0
+
+                                                                              0        0
+
+
+         CIF009     FISICA INTRODUCTORIA                                      3        6            R2 2024 C
+
+         CIF010     LAB. DE FISICA INTRODUCTORIA                              1        4            R2 2024 A
+
+         CIM002     MATEMATICAS II                                            5       15            R2 2024 B
+
+         HUM006     ESPAÑOL II                                                4       16            R2 2024 A
+SEM2
+         HUM059     INGLES II                                                 0        0
+
+         HUM060     LAB. DE INGLES II                                         0        0
+
+         HUM110     TEOLOGIA II                                               2        6            R2 2025 B
+
+         ICI065     GEOMETRIA DESCRIPTIVA                                     2        8            R2 2024 A
+
+
+
+
+Pag.      1 de 5          Su información de Índice General y Créditos Cursados se actualizará al finalizar el período académico que
+                          cursa actualmente.
+   Validadas                                Universidad Católica del Cibao
+   No Cursadas                                                                                                              11/29/2026
+   Reprobadas
+                                                      UCATECI                                                               4:13:37 PM
+   Convalidadas
+   Revalidadas
+                                VALIDACIÓN DE ASIGNATURAS CURSADAS SEGÚN
+                                                  PÉNSUM
+         ICI066    LAB. DE GEOMETRIA DESCRIPTIVA                             1        4            R2 2024 A
+
+SEM2                                                                         18      59
+
+
+         ADM002    ADMINISTRACION I                                          3        9            R3 2024 B
+
+         CIF011    FISICA I                                                  3        9            R3 2024 B
+
+         CIF012    LAB. DE FISICA I                                          1        3            R3 2024 B
+
+         CIM004    CALCULO I                                                 5       20            R3 2024 A
+
+         CIQ016    QUIMICA I                                                 3        9            R2 2025 B
+
+         CIQ017    LAB. DE QUIMICA I                                         1        4            R2 2025 A
+
+         IIN005    SEMINARIO I                                               0        0            R3 2024 P
+SEM3
+         IIN100    DIBUJO TECNICO I                                          2        8            R3 2024 A
+
+         IIN101    LAB. DE DIBUJO TECNICO I                                  1        4            R3 2024 A
+
+         IIN197    FILOSOFIA DE LA INGENIERIA                                3        9            R2 2025 B
+
+         LIN013    INGLES TECNICO I (IIN)                                    0        0
+
+         LIN014    LAB. DE INGLES TECNICO I (IIN)                            0        0
+
+                                                                             22      75
+
+
+         CIF013    FISICA II                                                 3        9            R1 2025 B
+
+         CIF014    LAB. DE FISICA II                                         1        4            R1 2025 A
+
+         CIM010    CALCULO II                                                5       20            R1 2025 A
+
+         CIM013    ESTADISTICAS I                                            2        6            R3 2025 B
+
+         CIM014    LAB. DE ESTADISTICAS I                                    1        4            R3 2025 A
+
+         IIN102    TECNOLOGIA MECANICA I                                     2        8            R1 2025 A
+
+SEM4     IIN103    LAB. DE TECNOLOGIA MECANICA I                             2        8            R1 2025 A
+
+         IIN104    DIBUJO TECNICO II                                         2        6            R1 2025 B
+
+         IIN105    LAB. DE DIBUJO TECNICO II                                 1        4            R1 2025 A
+
+         LIN015    INGLES TECNICO II (IIN)                                   0        0
+
+         LIN016    LAB. DE INGLES TECNICO II (IIN)                           0        0
+
+                                                                             19      69
+
+
+         CIM011    CALCULO III                                               4       12            R2 2025 B
+
+         HUM008    METODOLOGIA DE LA INVESTIGACION                           3        9            R1 2026 B
+
+         IIN022    SEMINARIO II                                              0        0            R2 2025 P
+SEM5
+         IIN106    MECANICA DE FLUIDOS                                       2        6            R3 2025 B
+
+         IIN107    LAB. DE MECANICA DE FLUIDOS                               1        4            R3 2025 A
+
+         IIN108    TECNOLOGIA MECANICA II                                    2        8            R2 2025 A
+
+
+
+
+Pag.      2 de 5         Su información de Índice General y Créditos Cursados se actualizará al finalizar el período académico que
+                         cursa actualmente.
+   Validadas                              Universidad Católica del Cibao
+   No Cursadas                                                                                                             11/29/2026
+   Reprobadas
+                                                    UCATECI                                                                4:13:37 PM
+   Convalidadas
+   Revalidadas
+                              VALIDACIÓN DE ASIGNATURAS CURSADAS SEGÚN
+                                                PÉNSUM
+         IIN109    LAB. DE TECNOLOGIA MECANICA II                           2        8            R2 2025 A
+
+         IIN110    INGENIERIA DE METODOS I                                  2        4            R3 2025 C
+
+         IIN111    LAB. DE INGENIERIA DE METODOS I                          1        2            R3 2025 C
+
+SEM5     IIN118    INTRODUCCION A LOS CIRCUITOS                             2        6            R2 2025 B
+
+         IIN119    LAB. DE INTRODUCCION A LOS                               1        3            R2 2025 B
+
+                                                                            20      62
+
+
+         IIN112    MANTENIMIENTO INDUSTRIAL                                 2        8            R3 2025 A
+
+         IIN113    LAB. DE MANTENIMIENTO INDUSTRIAL                         1        4            R3 2025 A
+
+         IIN114    MECANICA RACIONAL I                                      3       12            R1 2026 A
+
+         IIN115    LAB. DE MECANICA RACIONAL I                              1        3            R1 2026 B
+
+         IIN116    CIENCIA DE LOS MATERIALES                                2        6            R1 2026 B
+
+         IIN117    LAB. DE CIENCIA DE LOS MATERIALES                        1        4            R1 2026 A
+
+         IIN122    INGENIERIA DE METODOS II                                 2        6            R1 2026 B
+
+SEM6     IIN123    LAB. DE INGENIERIA DE METODOS II                         1        3            R1 2026 B
+
+         IIN124    HIGIENE INDUSTRIAL                                       2        6            R1 2026 B
+
+         IIN125    LAB. DE HIGIENE INDUSTRIAL                               1        3            R1 2026 B
+
+         IIN132    INTRODUCCION A LA ELECTRONICA                            3        3            R3 2025 D
+
+         IIN133    LAB. DE INTRODUCCION A LA                                1        1            R3 2025 D
+
+         IIN198    DIRECCION DE OPERACIONES I                               3       12            R2 2026 A
+
+                                                                            23      71
+
+
+         IIN081    PROYECTO INTEGRADOR DE CONOCIMIENTO                      0        0
+
+         IIN126    RESISTENCIA DE MATERIALES I                              3        9            R2 2026 B
+
+         IIN127    LAB. DE RESISTENCIA DE MATERIALES I                      1        3            R2 2026 B
+
+         IIN134    CONTABILIDAD PARA INGENIERO                              0        0
+
+         IIN135    LAB. DE CONTABILIDAD PARA INGENIERO                      0        0
+
+SEM7     IIN138    INTRODUCCION A LA TERMODINAMICA                          3       12            R1 2026 A
+
+         IIN140    SEGURIDAD INDUSTRIAL                                     2        8            R2 2026 A
+
+         IIN141    LAB. DE SEGURIDAD INDUSTRIAL                             1        4            R2 2026 A
+
+         IIN199    DIRECCION DE OPERACIONES II                              0        0
+
+                                                                            10      36
+
+
+         CIM015    ESTADISTICAS II                                          2        8            R1 2026 A
+
+         CIM016    LAB. DE ESTADISTICAS II                                  1        4            R1 2026 A
+
+SEM8     IIN041    SEMINARIO III                                            0        0            R1 2026 P
+
+         IIN128    INTRODUCCION A LA INGENIERIA                             2        8            R2 2026 A
+
+         IIN129    LAB. DE INTRODUCCION A LA                                1        4            R2 2026 A
+
+
+Pag.      3 de 5        Su información de Índice General y Créditos Cursados se actualizará al finalizar el período académico que
+                        cursa actualmente.
+   Validadas                              Universidad Católica del Cibao
+   No Cursadas                                                                                                             11/29/2026
+   Reprobadas
+                                                    UCATECI                                                                4:13:37 PM
+   Convalidadas
+   Revalidadas
+                              VALIDACIÓN DE ASIGNATURAS CURSADAS SEGÚN
+                                                PÉNSUM
+         IIN142    LOGISTICA I                                              0        0
+
+         IIN143    LAB. DE LOGISTICA I                                      0        0
+
+         IIN148    FUNDAMENTO DE SUPERVISION                                0        0
+
+         IIN152    INVESTIGACION DE OPERACIONES I                           0        0
+
+SEM8     IIN153    LAB. DE INVESTIGACION DE                                 0        0
+
+         IIN154    MAQUINAS ELECTRICAS I                                    0        0
+
+         IIN155    LAB. DE MAQUINAS ELECTRICAS                              0        0
+
+                                                                            6       24
+
+
+         ADM001    ECONOMIA I                                               3        9            R2 2026 B
+
+         HUM428    TEOLOGIA III                                             2        8            R2 2026 A
+
+         IIN150    LOGISTICA II                                             0        0
+
+         IIN151    LAB. DE LOGISTICA II                                     0        0
+
+         IIN156    FILOSOFIA DE LA CALIDAD                                  0        0
+
+         IIN158    INTRODUCCION A LA NEUMATICA                              0        0
+
+         IIN159    LAB. DE INTRODUCCION A LA NEUMATICA                      0        0
+SEM9
+         IIN160    INVESTIGACION DE OPERACIONES II                          0        0
+
+         IIN161    LAB. DE INVESTIGACION DE                                 0        0
+
+         IIN162    INGENIERIA ECONOMICA                                     0        0
+
+         IIN172    AUTOMATISMO ELECTRICO                                    0        0
+
+         IIN173    LAB. DE AUTOMATISMO ELECTRICO                            0        0
+
+                                                                            5       17
+
+
+         CON416    ANALISIS DE ESTADOS FINANCIEROS                          0        0
+
+         HUM003    INTRODUCCION A LA SOCIOLOGIA                             3       12            R1 2024 A
+
+         HUM012    ETICA PROFESIONAL                                        0        0
+
+         IIN039    ANTEPROYECTO DE TESIS                                    0        0
+
+         IIN048    SEMINARIO IV                                             0        0
+
+         IIN068    EMPRENDEDOR DE EMPRESAS I                                0        0
+
+SEM10    IIN164    INSTALACIONES ELECTRICAS I                               0        0
+
+         IIN165    LAB. DE INSTALACIONES ELECTRICAS I                       0        0
+
+         IIN168    CONTROL ESTADISTICO DE LA CALIDAD                        0        0
+
+         IIN169    LAB. DE CONTROL ESTADISTICO DE LA                        0        0
+
+         IIN201    DISEÑO Y DESARROLLO DE PRODUCTOS                         0        0
+
+                                                                            3       12
+
+
+         ADM026    PSICOLOGIA INDUSTRIAL                                    0        0
+SEM11
+         IIN044    ANALISIS DE COSTO                                        0        0
+
+
+Pag.      4 de 5        Su información de Índice General y Créditos Cursados se actualizará al finalizar el período académico que
+                        cursa actualmente.
+        Validadas                              Universidad Católica del Cibao
+        No Cursadas                                                                                                             11/29/2026
+        Reprobadas
+                                                         UCATECI                                                                4:13:37 PM
+        Convalidadas
+        Revalidadas
+                                   VALIDACIÓN DE ASIGNATURAS CURSADAS SEGÚN
+                                                     PÉNSUM
+              IIN146    CLIMATIZACION INDUSTRIAL                                 0        0
+
+              IIN147    LAB. DE CLIMATIZACION INDUSTRIAL                         0        0
+
+              IIN170    NORMALIZACION INDUSTRIAL                                 0        0
+
+              IIN171    LAB. DE NORMALIZACION INDUSTRIAL                         0        0
+
+              IIN174    DISEÑO DE EXPERIMENTOS                                   0        0
+SEM11
+              IIN175    LAB. DE DISEÑO DE EXPERIMENTOS                           0        0
+
+              IIN200    DISEÑO Y EVALUACION DE PROYECTOS                         0        0
+
+              MDT001    MERCADOTECNIA I                                          0        0
+
+                                                                                 0        0
+
+
+              IIN087    PROYECTO INTEGRADOR DE CONOCIMIENTO                      0        0
+
+              IIN203    PASANTIA DE GRADO                                        0        0
+SEM12
+                                                                                 0        0
+
+
+Total                                                                           151      499
+
+Índice General: 3.41
+
+
+
+
+ Pag.          5 de 5        Su información de Índice General y Créditos Cursados se actualizará al finalizar el período académico que
+                             cursa actualmente.
+

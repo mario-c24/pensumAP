@@ -1,0 +1,361 @@
+{
+ "fuente": "GraduaWeb UCATECI 29/11/2026",
+ "estado": {
+  "AGR 001": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2024"
+  },
+  "CIM 001": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2024"
+  },
+  "HUM 002": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2024"
+  },
+  "HUM 018": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2024"
+  },
+  "HUM 103": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2024"
+  },
+  "HUM 106": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2024"
+  },
+  "HUM 111": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2025"
+  },
+  "CIF 009": {
+   "estado": "aprobada",
+   "nota": "C",
+   "periodo": "R2 2024"
+  },
+  "CIF 010": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2024"
+  },
+  "CIM 002": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2024"
+  },
+  "HUM 006": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2024"
+  },
+  "HUM 110": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2025"
+  },
+  "ICI 065": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2024"
+  },
+  "ICI 066": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2024"
+  },
+  "ADM 002": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R3 2024"
+  },
+  "CIF 011": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R3 2024"
+  },
+  "CIF 012": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R3 2024"
+  },
+  "CIM 004": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R3 2024"
+  },
+  "CIQ 016": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2025"
+  },
+  "CIQ 017": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2025"
+  },
+  "IIN 005": {
+   "estado": "aprobada",
+   "nota": "P",
+   "periodo": "R3 2024"
+  },
+  "IIN 100": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R3 2024"
+  },
+  "IIN 101": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R3 2024"
+  },
+  "IIN 197": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2025"
+  },
+  "CIF 013": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2025"
+  },
+  "CIF 014": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2025"
+  },
+  "CIM 010": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2025"
+  },
+  "CIM 013": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R3 2025"
+  },
+  "CIM 014": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R3 2025"
+  },
+  "IIN 102": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2025"
+  },
+  "IIN 103": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2025"
+  },
+  "IIN 104": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2025"
+  },
+  "IIN 105": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2025"
+  },
+  "CIM 011": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2025"
+  },
+  "HUM 008": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2026"
+  },
+  "IIN 022": {
+   "estado": "aprobada",
+   "nota": "P",
+   "periodo": "R2 2025"
+  },
+  "IIN 106": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R3 2025"
+  },
+  "IIN 107": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R3 2025"
+  },
+  "IIN 108": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2025"
+  },
+  "IIN 109": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2025"
+  },
+  "IIN 110": {
+   "estado": "aprobada",
+   "nota": "C",
+   "periodo": "R3 2025"
+  },
+  "IIN 111": {
+   "estado": "aprobada",
+   "nota": "C",
+   "periodo": "R3 2025"
+  },
+  "IIN 118": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2025"
+  },
+  "IIN 119": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2025"
+  },
+  "IIN 112": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R3 2025"
+  },
+  "IIN 113": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R3 2025"
+  },
+  "IIN 114": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2026"
+  },
+  "IIN 115": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2026"
+  },
+  "IIN 116": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2026"
+  },
+  "IIN 117": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2026"
+  },
+  "IIN 122": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2026"
+  },
+  "IIN 123": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2026"
+  },
+  "IIN 124": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2026"
+  },
+  "IIN 125": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R1 2026"
+  },
+  "IIN 132": {
+   "estado": "aprobada",
+   "nota": "D",
+   "periodo": "R3 2025"
+  },
+  "IIN 133": {
+   "estado": "aprobada",
+   "nota": "D",
+   "periodo": "R3 2025"
+  },
+  "IIN 198": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2026"
+  },
+  "IIN 126": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2026"
+  },
+  "IIN 127": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2026"
+  },
+  "IIN 138": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2026"
+  },
+  "IIN 140": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2026"
+  },
+  "IIN 141": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2026"
+  },
+  "CIM 015": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2026"
+  },
+  "CIM 016": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2026"
+  },
+  "IIN 041": {
+   "estado": "aprobada",
+   "nota": "P",
+   "periodo": "R1 2026"
+  },
+  "IIN 128": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2026"
+  },
+  "IIN 129": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2026"
+  },
+  "ADM 001": {
+   "estado": "aprobada",
+   "nota": "B",
+   "periodo": "R2 2026"
+  },
+  "HUM 428": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R2 2026"
+  },
+  "HUM 003": {
+   "estado": "aprobada",
+   "nota": "A",
+   "periodo": "R1 2024"
+  }
+ },
+ "oficial": {
+  "creditos": 151,
+  "indice": 3.41,
+  "fecha": "29/11/2026",
+  "fuente": "GraduaWeb UCATECI"
+ }
+}
